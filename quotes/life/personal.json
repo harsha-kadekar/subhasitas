@@ -1,0 +1,14 @@
+{
+  "source": "Personal",
+  "quotes": [
+    {"id": "personal-001", "text": {"en": "Quick fixes never work"}, "tags": ["quality", "patience"]},
+    {"id": "personal-002", "text": {"en": "Keep updating & changing"}, "tags": ["change", "learning"]},
+    {"id": "personal-003", "text": {"en": "Change is inevitable"}, "tags": ["change"]},
+    {"id": "personal-004", "text": {"en": "There are no bad questions"}, "tags": ["learning"]},
+    {"id": "personal-005", "text": {"en": "Don't take decisions in emotion"}, "tags": ["emotions", "decisions"]},
+    {"id": "personal-006", "text": {"en": "Don't judge"}, "tags": ["humility", "emotions"]},
+    {"id": "personal-007", "text": {"en": "Do deep analysis"}, "tags": ["thinking"]},
+    {"id": "personal-008", "text": {"en": "Lose the ego"}, "tags": ["humility"]},
+    {"id": "personal-009", "text": {"en": "Shun the attachments"}, "tags": ["detachment"]}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "source": "Google I/O 2009 - The Myth of the Genius Programmer",
+  "source_url": "https://www.youtube.com/watch?v=0SARbwvhupQ",
+  "author": "Brian Fitzpatrick, Ben Collins-Sussman",
+  "quotes": [
+    {"id": "genius-myth-001", "text": {"en": "Embrace failure & learn from it"}, "tags": ["failure", "learning"]},
+    {"id": "genius-myth-002", "text": {"en": "Criticism is not evil"}, "tags": ["feedback", "humility"]},
+    {"id": "genius-myth-003", "text": {"en": "Collaborate early and often"}, "tags": ["teamwork"]},
+    {"id": "genius-myth-004", "text": {"en": "Don't try to be a genius"}, "tags": ["humility", "teamwork"]},
+    {"id": "genius-myth-005", "text": {"en": "Be vulnerable"}, "tags": ["humility", "teamwork"]},
+    {"id": "genius-myth-006", "text": {"en": "Iterate quickly"}, "tags": ["learning", "failure"]},
+    {"id": "genius-myth-007", "text": {"en": "Be a small fish"}, "tags": ["humility", "learning"]}
+  ]
+}
