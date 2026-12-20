@@ -9,6 +9,7 @@
     {"id": "genius-myth-004", "text": {"en": "Don't try to be a genius"}, "tags": ["humility", "teamwork"]},
     {"id": "genius-myth-005", "text": {"en": "Be vulnerable"}, "tags": ["humility", "teamwork"]},
     {"id": "genius-myth-006", "text": {"en": "Iterate quickly"}, "tags": ["learning", "failure"]},
-    {"id": "genius-myth-007", "text": {"en": "Be a small fish"}, "tags": ["humility", "learning"]}
+    {"id": "genius-myth-007", "text": {"en": "Be a small fish"}, "tags": ["humility", "learning"]},
+    {"id": "genius-myth-008", "text": {"en": "Failure is an option, except in one case. It's failing on the same thing repeatedly."}, "author": "Brian Fitzpatrick", "tags": ["failure", "learning"]}
   ]
 }

@@ -1,0 +1,7 @@
+{
+  "source": "Manusmriti",
+  "source_url": "https://sa.wikisource.org/wiki/मनुस्मृतिः/अष्टमोध्यायः",
+  "quotes": [
+    {"id": "manusmriti-001", "text": {"sa": "धर्मो रक्षति रक्षितः", "sa-Latn": "Dharmo rakshati rakshitah", "en": "Dharma protects those who protect it."}, "ref": "8.15", "note": "Part of the first line of the verse. The English is a common free rendering; more literally, dharma, when protected, protects.", "tags": ["dharma"]}
+  ]
+}
