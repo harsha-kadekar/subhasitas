@@ -1,0 +1,8 @@
+{
+  "source": "The Mythical Man-Month in the age of AI",
+  "source_url": "https://j11g.com/the-mythical-man-month-in-the-age-of-ai",
+  "author": "Jan van den Berg",
+  "quotes": [
+    {"id": "man-month-ai-001", "text": {"en": "Adding agents to a project with unclear requirements gets you the wrong answer faster."}, "tags": ["ai", "requirements"]}
+  ]
+}

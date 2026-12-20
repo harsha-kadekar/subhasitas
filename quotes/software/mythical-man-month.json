@@ -1,0 +1,7 @@
+{
+  "source": "The Mythical Man-Month",
+  "author": "Frederick P. Brooks Jr.",
+  "quotes": [
+    {"id": "mythical-man-month-001", "text": {"en": "Adding manpower to a late software project makes it later."}, "note": "Brooks's Law (1975), as quoted in https://j11g.com/the-mythical-man-month-in-the-age-of-ai; the original book was not checked.", "tags": ["teamwork", "planning"]}
+  ]
+}

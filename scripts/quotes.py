@@ -22,7 +22,7 @@ def load():
             if quote["id"] in seen:
                 sys.exit(f"duplicate id {quote['id']}: {seen[quote['id']]} and {path}")
             seen[quote["id"]] = path
-            result.append({**quote, "category": category, **shared})
+            result.append({**shared, **quote, "category": category})
     return result
 
 

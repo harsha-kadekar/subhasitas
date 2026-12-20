@@ -19,7 +19,7 @@ A collection of quotes (Sanskrit: सुभाषित, subhāṣita) as JSON f
 }
 ```
 
-`id`, `text` and `source` are required. Ids are unique across the repo and never change. `text` is keyed by language code: `en`, `kn`, `sa`, `sa-Latn` (transliteration).
+`id`, `text` and `source` are required. A quote can have a `note`, for example when the wording is tidied or second-hand, and its own `author` when that differs from the file's. Ids are unique across the repo and never change. `text` is keyed by language code: `en`, `kn`, `sa`, `sa-Latn` (transliteration).
 
 ## Getting quotes
 
